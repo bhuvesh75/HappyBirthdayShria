@@ -47,7 +47,7 @@ window.BIRTHDAY = {
     intro: "",
     photos: [
       { src: "images/photo-01.jpg", thumb: "images/photo-01-thumb.jpg",
-        title: "Main character energy ✨", caption: "Arms wide open, owning the stage like the whole festival was thrown just for you." },
+        title: "Main character energy ✨", caption: "Arms wide open, owning the stage." },
       { src: "images/photo-02.jpg", thumb: "images/photo-02-thumb.jpg",
         title: "Cathedral vibes ⛪", caption: "A grand old cathedral, a blue floral dress and that big smile — picture perfect." },
       { src: "images/photo-03.jpg", thumb: "images/photo-03-thumb.jpg",
