@@ -88,7 +88,7 @@ window.BIRTHDAY = {
     signature: "— Bhuvesh",
     finalLine: "Keep shining, Shria ✨",
     hugButton: "Send a hug 🤗",
-    nextButton: "One last surprise 😎",
+    nextButton: "Last one 😎",
   },
 
   /* ---------- Page 4: the gang photo + song ---------- */
