@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Wassup my gang 😎</title>
+  <meta name="theme-color" content="#2b1055">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>😎</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Permanent+Marker&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-gang">
+  <div class="sunset-glow" aria-hidden="true"></div>
+  <main class="page-wrap gang-wrap">
+    <h1 class="gang-title" id="title"></h1>
+    <p class="gang-sub" id="subtitle"></p>
+
+    <figure class="gang-frame veiled" id="frame">
+      <img id="gangPhoto" alt="">
+      <button class="btn btn-primary btn-big drop-beat" id="dropBeat" type="button"></button>
+    </figure>
+
+    <section class="gang-end" id="gangEnd">
+      <p class="finale-line gang-closing" id="closing"></p>
+      <a class="btn btn-ghost" id="againBtn" href="index.html" data-go></a>
+    </section>
+  </main>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Pause music" hidden>
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio id="bgm" preload="auto" loop></audio>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/gang.js"></script>
+</body>
+</html>

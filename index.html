@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Happy Birthday Shria 🎂</title>
+  <meta name="description" content="Someone got you a cake. Make a wish and blow out the candles 🕯️">
+  <meta property="og:title" content="Happy Birthday Shria 🎂">
+  <meta property="og:description" content="Someone got you a cake. Make a wish and blow out the candles 🕯️">
+  <meta name="theme-color" content="#140e0b">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Dancing+Script:wght@700&family=Quicksand:wght@500;600;700&family=Satisfy&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/cake-lit.jpg">
+  <link rel="preload" as="image" href="images/cake-unlit.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-cake">
+  <div class="bokeh" id="bokeh" aria-hidden="true"></div>
+  <div class="lights-on-bg" aria-hidden="true"></div>
+  <div class="bunting" id="bunting" aria-hidden="true"></div>
+
+  <main class="stage" id="stage">
+    <header class="cake-header">
+      <h1 class="title" id="title">Make a wish ✨</h1>
+      <p class="hint" id="hint"></p>
+    </header>
+
+    <div class="cake-wrap" id="cakeWrap">
+      <img class="cake-photo" id="cakePhoto" src="images/cake-unlit.jpg" alt="A chocolate birthday cake with five candles">
+      <svg class="cake-name" id="cakeName" viewBox="0 0 683 760" aria-hidden="true"></svg>
+      <div class="room-dim" id="roomDim" aria-hidden="true"></div>
+      <div class="flames" id="flames"></div>
+    </div>
+
+    <section class="controls" id="controls">
+      <button class="btn btn-primary btn-big" id="blowBtn" type="button">Blow</button>
+    </section>
+
+    <section class="after" id="after" hidden>
+      <div class="lyrics" id="lyrics" aria-live="polite"></div>
+      <p class="greeting" id="greeting"></p>
+      <div class="btn-row after-actions" id="afterActions">
+        <a class="btn btn-primary btn-big" id="nextBtn" href="wishes.html" data-go>Next</a>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-link" id="replayBtn" type="button">🎵 Play the song again</button>
+        <button class="btn btn-link" id="relightBtn" type="button">🕯️ Light the candles again</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="balloons" id="balloons" aria-hidden="true"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cake.js"></script>
+</body>
+</html>
