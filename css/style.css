@@ -741,7 +741,7 @@ img { display: block; max-width: 100%; }
 /* small floating music toggle */
 .music-btn {
   position: fixed;
-  right: max(16px, env(safe-area-inset-right));
+  left: max(16px, env(safe-area-inset-left));
   bottom: max(16px, env(safe-area-inset-bottom));
   z-index: 70;
   width: 54px;
